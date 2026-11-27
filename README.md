@@ -15,7 +15,7 @@ gcc menu.c -o jogo
 ./jogo
 ```
 
-O jogo foi feito para o Windows (usa system("cls")). Se as cores não aparecerem, tente no Windows Terminal. Deixa o terminal em tela cheia porque o tabuleiro é grande.
+O jogo foi feito para o Windows (usa system("cls")). Se as cores não aparecerem, tente no Windows Terminal. Use o terminal em tela cheia porque o tabuleiro é grande.
 
 ## Como jogar
 
@@ -23,6 +23,7 @@ O jogo foi feito para o Windows (usa system("cls")). Se as cores não aparecerem
 - Todo mundo começa no INÍCIO com R$ 4000.
 - Na sua vez você joga dois dados e anda a soma deles. Quem passa pelo INÍCIO ganha um dinheiro extra.
 - Se cair numa propriedade sem dono, pode comprar. Se cair na de outro jogador, paga aluguel pra ele.
+- Se cair numa propriedade sua, pode pagar pra melhorar ela. Cada melhoria sobe um nível (vai de N0 até N5), custa metade do preço da propriedade e deixa o aluguel mais caro.
 - Quanto mais perto do fim do tabuleiro, mais cara a propriedade e maior o aluguel.
 - Se tirar dupla nos dados, joga de novo. Três duplas seguidas mandam direto pra prisão.
 - Cair em "VÁ PARA A PRISÃO" também manda pra prisão, sem passar pelo INÍCIO.
@@ -34,10 +35,8 @@ Quem não tiver dinheiro pra pagar um aluguel vai à falência: sai do jogo e as
 
 ## O que ainda falta
 
-- Construir casas e hotéis nas propriedades (o nível já aparece no tabuleiro, mas ainda não dá pra aumentar)
 - Vender propriedades pra conseguir pagar as dívidas e continuar no jogo (por enquanto quem não paga o aluguel já quebra)
 - Regras da prisão (por enquanto o jogador só é movido pra lá)
 - Eventos durante a partida
 - Casas especiais, tipo sorte/revés e impostos
 - Balancear os preços e os aluguéis
-- Separar o código em funções (hoje está tudo dentro da main)
